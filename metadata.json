@@ -1,0 +1,6 @@
+{
+  "name": "Flood Evacuation Challenge",
+  "description": "An interactive 2D top-down climate literacy mini-game where players navigate a flooding house to pack essential items for a safe evacuation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
